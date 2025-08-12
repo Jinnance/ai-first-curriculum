@@ -5,22 +5,19 @@
 	"private": true,
 	"devDependencies": {
 		"@biomejs/biome": "^2.1.4",
-		"@types/bun": "latest"
+		"@commitlint/cli": "^19.8.1",
+		"@commitlint/config-conventional": "^19.8.1",
+		"@types/bun": "latest",
+		"husky": "^9.1.7"
 	},
 	"peerDependencies": {
 		"typescript": "^5"
 	},
-
-	
-  	"scripts": {
-    "lint": "biome lint .",
-    "lint:fix": "biome lint --write .",
-    "format": "biome format .",
-    "format:fix": "biome format --write ."
-  	}
-	
+	"scripts": {
+		"lint": "biome lint .",
+		"lint:fix": "biome lint --write .",
+		"format": "biome format .",
+		"format:fix": "biome format --write .",
+		"prepare": "husky"
+	}
 }
-
-
-
-
